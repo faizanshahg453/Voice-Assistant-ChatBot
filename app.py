@@ -6,12 +6,12 @@ import time
 
 recogniser = sr.Recognizer()
 engine = pyttsx3.init()
-
+# Speak Function
 def speak(text):
     print("Chatbot",text)
     engine.say(text)
     engine.runAndWait()
-
+# Listen Function
 def listen():
     with sr.Microphone() as source:
         print("Listening")
@@ -23,7 +23,7 @@ def listen():
         return command
     except:
         return ""
-    
+    # Chatbot Functions
 def chatbot():
     speak("Hello! Say Linkedin,Github,Youtube, Say Bye to exit")
     while True:
